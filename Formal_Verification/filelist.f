@@ -1,0 +1,11 @@
+../rtl/alu.v
+../rtl/cntr.v
+../rtl/demux.v
+../rtl/data_mem.v
+../rtl/decoder.v
+../rtl/gpr.v
+../rtl/inst_mem.v
+../rtl/mux.v
+../rtl/pc.v
+../rtl/sign.v
+../rtl/top.v
