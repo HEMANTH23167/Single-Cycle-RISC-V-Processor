@@ -111,5 +111,5 @@ irun -access +rwc -clean -top top_tb *.v
 ## Author
 
 - HEMANTH B R
-- Final-Year ECE Student | VLSI  Digital Design
+- MTECH Student | VLSI  Digital Design
 
