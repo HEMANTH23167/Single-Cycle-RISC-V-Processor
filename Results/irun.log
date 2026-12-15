@@ -1,0 +1,79 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Feb 26, 2026 at 18:40:47 IST
+irun
+	-access +rwc
+	-f filelist.f
+		+incdir+design
+		design/top.v
+		testbench/top_tb.v
+file: testbench/top_tb.v
+	module worklib.tb_top:v
+		errors: 0, warnings: 0
+ncvlog: *W,SPDUSD: Include directory design given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_top
+        .result(alu_result)
+                         |
+ncelab: *W,CUVMPW (./design/top.v,121|25): port sizes differ in port connection (32/33).
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_top:v <0x26b005c2>
+			streams:   5, words:  7548
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		              Instances  Unique
+		Modules:             12      12
+		Registers:           18      18
+		Scalar wires:         9       -
+		Expanded wires:      33       1
+		Vectored wires:      13       -
+		Always blocks:        8       8
+		Initial blocks:       7       7
+		Cont. assignments:    8       8
+		Pseudo assignments:   3       3
+	Writing initial simulation snapshot: worklib.tb_top:v
+Loading snapshot worklib.tb_top:v .................... Done
+ncsim> source /home/installs/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> run
+ncsim: *W,RMEMNOF: $readmem error: open failed on file "gpr.hex".
+            File: ./design/gpr.v, line = 17, pos = 35
+           Scope: tb_top.DUT.RF
+            Time: 0 FS + 0
+
+ncsim: *W,RMEMNOF: $readmem error: open failed on file "data_mem.hex".
+            File: ./design/data_mem.v, line = 14, pos = 36
+           Scope: tb_top.DUT.DMEM
+            Time: 0 FS + 0
+
+PC=x | rs1=xx(x) rs2=xx(x) rd=xx | ALU=x | WB=x | WE=x
+PC=0 | rs1=x1(10) rs2=x2(5) rd=x3 | ALU=15 | WB=15 | WE=1
+PC=1 | rs1=x1(10) rs2=x2(5) rd=x4 | ALU=5 | WB=5 | WE=1
+PC=2 | rs1=x1(10) rs2=x2(5) rd=x5 | ALU=0 | WB=0 | WE=1
+PC=3 | rs1=x1(10) rs2=x2(5) rd=x6 | ALU=15 | WB=15 | WE=1
+PC=4 | rs1=x1(10) rs2=x2(5) rd=x7 | ALU=15 | WB=15 | WE=1
+PC=5 | rs1=x1(10) rs2=x2(5) rd=x8 | ALU=0 | WB=0 | WE=1
+PC=6 | rs1=x1(10) rs2=x0(0) rd=x9 | ALU=12 | WB=12 | WE=1
+PC=7 | rs1=x1(10) rs2=x0(0) rd=x10 | ALU=14 | WB=x | WE=1
+PC=8 | rs1=x1(10) rs2=x10(x) rd=x0 | ALU=26 | WB=26 | WE=0
+PC=9 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=1
+PC=10 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=1
+PC=11 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=1
+PC=12 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=1
+PC=13 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=1
+PC=14 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=1
+PC=15 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=1
+PC=16 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=0
+PC=17 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=0
+PC=18 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=0
+PC=19 | rs1=x0(0) rs2=x0(0) rd=x0 | ALU=0 | WB=0 | WE=0
+CPU TEST PASSED 
+Simulation complete via $finish(1) at time 206 NS + 0
+./testbench/top_tb.v:92         $finish;
+ncsim> exit
+TOOL:	irun(64)	15.20-s086: Exiting on Feb 26, 2026 at 18:40:47 IST  (total: 00:00:00)
