@@ -1,0 +1,39 @@
+====================================================
+  JasperGold - Superlint Violation/Property Report  
+====================================================
+
+---[ <Report Information> ]---------------
+------------------------------------------
+ Num  | module | created date             
+------------------------------------------
+[1]     top      Mar 24 13:19:32 IST 2026 
+
+
+********************************************************************************************
+
+VIOLATIONS SUMMARY
+---[ <Domain: AUTO_FORMAL> ]--------------------------------------------
+------------------------------------------------------------------------
+ Num  | Category              | Error | Warning | Info | Waived | Total 
+------------------------------------------------------------------------
+[1]     AUTO_FORMAL_DEAD_CODE   0       0         0      7        7     
+
+---[ <AUTO_FORMAL_DEAD_CODE> ]----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity                                                                                                                | Tag         | Message                      | Source Location           | Instance-Module        | Grouping Status 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Waived (waive -rule {DEAD_CODE} -location {pc_mux.v} -comment "Default case intentional for X-propagation safety")        BLK_NO_RCHB   "The block is not reachable"   ../rtl/pc_mux.v :17         U_PC_MUX-pc_mux          -               
+[2]     Waived (waive -rule {DEAD_CODE} -location {wb_mux.v} -comment "Default case intentional for X-propagation safety")        BLK_NO_RCHB   "The block is not reachable"   ../rtl/wb_mux.v :17         U_WB_MUX-wb_mux          -               
+[3]     Waived (waive -rule {DEAD_CODE} -location {alu.v} -comment "Default case intentional for X-propagation safety")           BLK_NO_RCHB   "The block is not reachable"   ../rtl/alu.v :31            U_ALU-alu                -               
+[4]     Waived (waive -rule {DEAD_CODE} -location {alu.v} -comment "Default case intentional for X-propagation safety")           BLK_NO_RCHB   "The block is not reachable"   ../rtl/alu.v :32            U_ALU-alu                -               
+[5]     Waived (waive -rule {DEAD_CODE} -location {alu_control.v} -comment "Default case intentional for X-propagation safety")   BLK_NO_RCHB   "The block is not reachable"   ../rtl/alu_control.v :29    U_ALU_CTRL-alu_control   -               
+[6]     Waived (waive -rule {DEAD_CODE} -location {alu_control.v} -comment "Default case intentional for X-propagation safety")   BLK_NO_RCHB   "The block is not reachable"   ../rtl/alu_control.v :34    U_ALU_CTRL-alu_control   -               
+[7]     Waived (waive -rule {DEAD_CODE} -location {alu_control.v} -comment "Default case intentional for X-propagation safety")   BLK_NO_RCHB   "The block is not reachable"   ../rtl/alu_control.v :36    U_ALU_CTRL-alu_control   -               
+
+
+
+********************************************************************************************
+
+
+
+[JasperGold 2019.09] [Platform Linux] [Version 2019.09p002 64 bits] [Build date 2019.11.26 18:17:27 PST]
