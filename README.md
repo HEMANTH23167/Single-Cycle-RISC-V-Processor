@@ -299,6 +299,8 @@ Potential improvements to the processor include:
 **HEMANTH B R**
 
 M.Tech – VLSI Design
+hemanthhrh23167@gmail.com
+https://www.linkedin.com/in/hemanthbr23167/
 
 Interested in RTL Design, Functional Verification, Processor Architecture, and ASIC Design.
 
